@@ -67,7 +67,7 @@ npm run lint       # eslint
 npm run typecheck  # next typegen + tsc --noEmit
 ```
 
-CI (`.github/workflows/ci.yaml`, Node 22) runs lint, typecheck and build on every push/PR to `develop` and `main`; Dependabot keeps npm packages and Actions up to date.
+CI (`.github/workflows/ci.yaml`, Node 22) runs lint, typecheck and build on every push/PR to `develop`; Dependabot keeps npm packages and Actions up to date.
 
 ## Deployment
 
@@ -78,9 +78,9 @@ Two Vercel projects (Hobby-plan friendly, full isolation), both linked to this r
 | Environment | Vercel project | Production Branch | Domain |
 |-------------|----------------|-------------------|--------|
 | Simphonia TEST (mirror of prod) | `simphonia-test` | `develop` | `test.simphonia.pt` |
-| Simphonia PROD | `simphonia-prod` | `main` | `simphonia.pt` (`www` → 308 to apex) |
+| Simphonia PROD | `simphonia-prod` | `develop` | `simphonia.pt` (`www` → 308 to apex) |
 
-Each project builds only its own branch (Settings > Git > Ignored Build Step: `[ "$VERCEL_GIT_COMMIT_REF" = "<branch>" ] && exit 1 || exit 0`), and its **Production** environment holds that environment's values. DNS in Cloudflare (DNS only, not proxied): apex `A 216.198.79.1` + `A 64.29.17.1`, `www` and `test` `CNAME <project-specific>.vercel-dns-017.com` (values shown in Vercel > Domains). `simphonia-test` uses Vercel Authentication on all deployments (including `test.simphonia.pt`), so only team members can open it.
+There is no `main` branch: both projects build only `develop` (Settings > Git > Ignored Build Step: `[ "$VERCEL_GIT_COMMIT_REF" = "develop" ] && exit 1 || exit 0`), so a merge into `develop` deploys TEST and PROD together, and its **Production** environment holds that environment's values. DNS in Cloudflare (DNS only, not proxied): apex `A 216.198.79.1` + `A 64.29.17.1`, `www` and `test` `CNAME <project-specific>.vercel-dns-017.com` (values shown in Vercel > Domains). `simphonia-test` uses Vercel Authentication on all deployments (including `test.simphonia.pt`), so only team members can open it.
 
 Set these variables in Vercel (Settings > Environment Variables), per environment (`NEXT_PUBLIC_*` is inlined at build time):
 

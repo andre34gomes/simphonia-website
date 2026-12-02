@@ -2,7 +2,7 @@
 # Simphonia Website — CI
 # =============================================================================
 # Verifies every push/PR before Vercel deploys it:
-#   develop → Simphonia TEST, main → Simphonia PROD (Vercel git integration).
+#   develop → Simphonia TEST and Simphonia PROD (Vercel git integration; no main branch).
 # Steps: install (lockfile) → lint → type-check → production build.
 # NEXT_PUBLIC_* variables are optional at build time, so no secrets are needed.
 # =============================================================================
@@ -10,9 +10,9 @@ name: CI
 
 on:
   push:
-    branches: [develop, main]
+    branches: [develop]
   pull_request:
-    branches: [develop, main]
+    branches: [develop]
   workflow_dispatch: {}
 
 permissions:
