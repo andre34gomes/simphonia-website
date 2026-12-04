@@ -2,11 +2,12 @@ import { NextResponse } from "next/server";
 
 // iOS Universal Links configuration (apple-app-site-association).
 //
-// IMPORTANT: `$(APPLE_TEAM_ID)` is a placeholder carried over verbatim from
-// the previous static site — it was never substituted there either (no
-// build step/template engine existed to do so). Replace it with the real
-// 10-character Apple Developer Team ID (App Store Connect -> Membership)
-// before relying on Universal Links in production.
+// The app ID is the Apple Developer Team ID followed by the bundle ID; the
+// iOS project signs with the same team (`DEVELOPMENT_TEAM` in Xcode) and
+// claims `applinks:simphonia.pt` in `Runner.entitlements`.
+const APPLE_TEAM_ID = "TMZ469B3A7";
+const IOS_BUNDLE_ID = "com.simphonia.app";
+
 export function GET() {
   return NextResponse.json(
     {
@@ -14,11 +15,8 @@ export function GET() {
         apps: [],
         details: [
           {
-            appID: "$(APPLE_TEAM_ID).com.simphonia.app",
-            paths: [
-              "/join",
-              "/join?*",
-            ],
+            appID: `${APPLE_TEAM_ID}.${IOS_BUNDLE_ID}`,
+            paths: ["/join", "/join?*"],
           },
         ],
       },
