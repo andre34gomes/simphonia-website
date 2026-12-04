@@ -6,7 +6,8 @@ const isProduction = process.env.NEXT_PUBLIC_APP_ENV === "production";
 
 // Content-Security-Policy and other security headers, applied to every
 // response. Scoped to the exact external hosts this app actually calls:
-// the environment's API (support live-status check) and self-hosted fonts/images
+// the environment's API (support contact form: guest token + ticket submission)
+// and self-hosted fonts/images
 // (next/font self-hosts Google fonts at build time, so no fonts.googleapis
 // .com / fonts.gstatic.com entries are needed, unlike the legacy static site).
 const csp = [

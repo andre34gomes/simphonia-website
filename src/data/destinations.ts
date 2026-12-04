@@ -6,7 +6,7 @@ export type Continent =
   | "Oceania";
 
 export interface Destination {
-  /** ISO 3166-1 alpha-2 code, used to render the flag emoji. */
+  /** ISO 3166-1 alpha-2 code, used to pick the flag SVG (see CountryFlag). */
   code: string;
   name: string;
   continent: Continent;
