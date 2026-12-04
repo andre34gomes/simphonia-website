@@ -1,247 +1,194 @@
 {
   "type": "privacy",
   "language": "en",
-  "lastUpdated": "2026-05-04",
+  "lastUpdated": "2026-11-01",
   "title": "Privacy Policy",
   "heroLabel": "Legal",
   "heroHeading1": "Privacy",
   "heroHeading2": "Policy",
-  "intro": "At Simphonia (\"we\", \"us\", \"our\"), we are committed to protecting your privacy in accordance with the General Data Protection Regulation (GDPR), the Portuguese Data Protection Law, and other applicable data protection legislation. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application and website (collectively, the \"Service\").",
+  "intro": "This policy explains what personal data Simphonia collects when you use our app, website and support (the \"Service\"), why we use it, who helps us process it, and the choices and rights you have. It applies wherever you live, and we follow the EU General Data Protection Regulation (GDPR) and Portuguese data protection law.",
   "sections": [
     {
-      "id": "info-collect",
-      "title": "1. Information We Collect",
+      "id": "summary",
+      "title": "1. The short version",
       "content": [
-        { "type": "heading", "level": 3, "text": "1.1 Account Information" },
-        { "type": "paragraph", "text": "When you create an account or make a purchase, we collect:" },
         { "type": "list", "items": [
-          "Full name and email address",
-          "Email sign-in verification codes (short-lived and single-use; stored only in protected, hashed form)",
-          "Profile photo (if provided via social login)",
-          "Account preferences: language, currency, and theme settings"
-        ]},
-        { "type": "heading", "level": 3, "text": "1.2 Social Login Data" },
-        { "type": "paragraph", "text": "If you sign in or register using a third-party provider (Google, Facebook, or Apple), we receive the following information from that provider:" },
-        { "type": "list", "items": [
-          "Name and email address associated with your social account",
-          "Profile photo URL",
-          "A unique provider identifier to link your social account"
-        ]},
-        { "type": "paragraph", "text": "Authentication tokens from social providers are used only during the login process and for identity verification." },
-        { "type": "heading", "level": 3, "text": "1.3 Purchase & Billing Information" },
-        { "type": "paragraph", "text": "When you make a purchase, we collect:" },
-        { "type": "list", "items": [
-          "Email address for order confirmation and eSIM delivery",
-          "Billing country (for tax and compliance purposes)",
-          "Phone number (optional, if provided at checkout)",
-          "Order details: plans purchased, quantities, prices, currency, and discount codes applied"
-        ]},
-        { "type": "paragraph", "text": "Payment card details (card number, expiry, CVC) are collected and processed exclusively by our payment processor, Stripe. We never receive or store your full payment card information on our servers." },
-        { "type": "heading", "level": 3, "text": "1.4 Usage Data" },
-        { "type": "paragraph", "text": "We automatically collect certain information when you use the Service:" },
-        { "type": "list", "items": [
-          "Device information: model, operating system, screen size, and eSIM compatibility",
-          "App version and build number",
-          "Feature interactions and navigation patterns",
-          "IP address",
-          "General location data at country/region level (derived from IP address — we do not use GPS or precise location tracking)",
-          "Timestamp of actions (e.g. login, purchase, chat)"
-        ]},
-        { "type": "heading", "level": 3, "text": "1.5 Crash Reports & Performance Data" },
-        { "type": "paragraph", "text": "We use Sentry, a third-party error monitoring service, to collect crash reports and performance diagnostics in production. This data includes stack traces, device metadata, and app state at the time of the error. Personal identifiers (PII) are automatically scrubbed before transmission. Crash reporting is disabled in development environments." },
-        { "type": "heading", "level": 3, "text": "1.6 Support & Chat Interactions" },
-        { "type": "paragraph", "text": "When you use the AI chat assistant or submit a support ticket, we collect:" },
-        { "type": "list", "items": [
-          "The content of your chat messages and support requests",
-          "Feedback you provide on AI responses (thumbs up/down)",
-          "Support ticket subject, message body, and status updates"
-        ]},
-        { "type": "paragraph", "text": "Chat messages are sent to third-party AI providers (OpenAI and/or Google Gemini) for response generation. We do not send your sign-in codes, payment details, or other sensitive account data to AI providers. The following information is shared with AI providers to generate relevant, personalized responses: conversation text, your preferred language and currency, your first name, authentication status, and — when you request account-related assistance — data retrieved on your behalf such as order details, eSIM status, and referral information." },
-        { "type": "heading", "level": 3, "text": "1.7 Referral Program Data" },
-        { "type": "paragraph", "text": "If you participate in our referral program, we collect and process your referral code, the number of successful referrals, and earned reward codes. This information is linked to your account email address." },
-        { "type": "heading", "level": 3, "text": "1.8 On-Device Storage" },
-        { "type": "paragraph", "text": "The app stores certain data locally on your device for functionality and convenience:" },
-        { "type": "list", "items": [
-          "Authentication tokens stored in secure device storage (iOS Keychain / Android Keystore)",
-          "App preferences (theme, language, currency) stored in local storage",
-          "Shopping cart contents stored locally",
-          "Favorite destinations stored locally and synced to our servers when you are logged in"
-        ]},
-        { "type": "paragraph", "text": "This data remains on your device and is not transmitted to our servers unless required for functionality (e.g., syncing favorites to your account when logged in)." }
-      ]
-    },
-    {
-      "id": "legal-basis",
-      "title": "2. Legal Basis for Processing (GDPR)",
-      "content": [
-        { "type": "paragraph", "text": "Under the GDPR, we process your personal data based on the following legal grounds:" },
-        { "type": "list", "items": [
-          "Contract performance (Art. 6(1)(b)): Processing necessary to provide the Service, fulfill eSIM orders, manage your account, and process payments",
-          "Legitimate interests (Art. 6(1)(f)): Fraud prevention, security monitoring, service improvement, analytics, and customer support",
-          "Consent (Art. 6(1)(a)): Marketing communications (you can withdraw consent at any time), and where AI chat messages are processed by third-party providers",
-          "Legal obligation (Art. 6(1)(c)): Tax compliance, financial record-keeping, and responding to lawful requests from authorities"
+          "We collect what we need to sell you eSIMs, deliver them, keep them working and help you",
+          "We do not sell your personal data, and we do not share it for advertising",
+          "There are no advertising trackers in our app or on our website, and we do not track you across other companies' apps or sites",
+          "Stripe handles your card details. We never see your full card number",
+          "eSIM providers receive the plan you bought and an order reference, not your name or email address",
+          "You can see, correct, download or delete your data, and turn marketing off, at any time"
         ]}
-      ]
-    },
-    {
-      "id": "how-we-use",
-      "title": "3. How We Use Your Information",
-      "content": [
-        { "type": "paragraph", "text": "We use the collected information for the following purposes:" },
-        { "type": "list", "items": [
-          "To provide, maintain, and improve the Service",
-          "To create and manage your user account",
-          "To process transactions, deliver eSIM profiles, and send order confirmations",
-          "To verify your email address during registration",
-          "To send single-use email sign-in verification codes",
-          "To provide customer support through AI chat and human agents",
-          "To process and respond to support tickets",
-          "To operate the referral program and deliver earned rewards",
-          "To send transactional communications (welcome emails, order confirmations, receipts, ticket updates, referral rewards)",
-          "To send marketing emails (only with your explicit opt-in consent)",
-          "To detect, prevent, and address fraud, abuse, and security issues",
-          "To monitor application performance and fix errors (via Sentry)",
-          "To analyze usage trends and improve user experience",
-          "To comply with legal obligations and enforce our Terms of Service"
-        ]}
-      ]
-    },
-    {
-      "id": "data-sharing",
-      "title": "4. Data Sharing & Third Parties",
-      "content": [
-        { "type": "paragraph", "text": "We do not sell, rent, or trade your personal information. We share data with third parties only as necessary to provide the Service:" },
-        { "type": "list", "items": [
-          "Airalo (eSIM provider): We share your email address and order details to provision and activate eSIM profiles. Airalo processes this data as a data processor on our behalf",
-          "Stripe (payment processor): Collects and processes your payment card details, billing email, and billing country. Stripe is PCI-DSS Level 1 certified. See Stripe's Privacy Policy at https://stripe.com/privacy",
-          "OpenAI and Google (AI providers): Chat conversation text, language preference, and currency are sent to generate AI responses. We do not send identifying personal data unless you include it in your messages. See OpenAI's Privacy Policy at https://openai.com/privacy and Google's Privacy Policy at https://policies.google.com/privacy",
-          "Sentry (error monitoring): Receives anonymized crash reports and performance data. PII is automatically scrubbed. See Sentry's Privacy Policy at https://sentry.io/privacy",
-          "Google, Facebook, Apple (social login providers): When you use social login, authentication data flows through these providers. We receive only name, email, and profile photo",
-          "Email delivery services: Transactional and marketing emails are sent through our email infrastructure",
-          "Legal authorities: We may disclose data when required by law, court order, or to protect our rights, safety, or property"
-        ]}
-      ]
-    },
-    {
-      "id": "data-security",
-      "title": "5. Data Security",
-      "content": [
-        { "type": "paragraph", "text": "We implement comprehensive security measures to protect your information:" },
-        { "type": "list", "items": [
-          "All data in transit is encrypted using TLS (Transport Layer Security)",
-          "Email sign-in verification codes are hashed, expire shortly, and can be used only once",
-          "Authentication tokens are stored in secure device storage (iOS Keychain / Android Keystore)",
-          "JWT-based authentication with automatic token rotation and expiration",
-          "API rate limiting and input sanitization to prevent abuse",
-          "Sensitive data fields are automatically scrubbed from error reports",
-          "Regular security audits and dependency vulnerability scanning"
-        ]},
-        { "type": "paragraph", "text": "While we strive to protect your data, no method of electronic transmission or storage is 100% secure. We cannot guarantee absolute security but are committed to continuous improvement of our security practices." }
-      ]
-    },
-    {
-      "id": "data-retention",
-      "title": "6. Data Retention",
-      "content": [
-        { "type": "paragraph", "text": "We retain your personal information as follows:" },
-        { "type": "list", "items": [
-          "Account data: Retained while your account is active. Deleted upon account deletion request, subject to legal retention obligations",
-          "Order and transaction records: Retained for a minimum of 7 years after the transaction date for tax and financial compliance purposes",
-          "Chat conversations: Retained for up to 12 months for service quality and support purposes",
-          "Support tickets: Retained for up to 24 months after resolution",
-          "Crash reports and performance data: Retained for up to 90 days",
-          "Marketing consent records: Retained for as long as the consent is valid, plus 3 years after withdrawal for compliance documentation"
-        ]},
-        { "type": "paragraph", "text": "You may request deletion of your account and associated data at any time through the Profile Settings page in the app or by contacting support@simphonia.pt. Upon deletion, your data will be removed from active systems within 30 days, except where retention is required by law." }
-      ]
-    },
-    {
-      "id": "your-rights",
-      "title": "7. Your Rights (GDPR & EU Law)",
-      "content": [
-        { "type": "paragraph", "text": "Under the GDPR and applicable data protection laws, you have the following rights regarding your personal data:" },
-        { "type": "list", "items": [
-          "Right of access (Art. 15): Request a copy of the personal data we hold about you",
-          "Right to rectification (Art. 16): Request correction of inaccurate or incomplete data. You can update your name directly in the app",
-          "Right to erasure / right to be forgotten (Art. 17): Request deletion of your data. You can delete your account directly through the app's Profile Settings",
-          "Right to restriction of processing (Art. 18): Request that we limit how we use your data while a concern is being resolved",
-          "Right to data portability (Art. 20): Request a machine-readable copy of the data you have provided to us",
-          "Right to object (Art. 21): Object to processing based on legitimate interests, including for direct marketing purposes",
-          "Right to withdraw consent (Art. 7): You may withdraw consent for marketing emails at any time through the app or the unsubscribe link. Withdrawal does not affect the lawfulness of processing based on consent before its withdrawal"
-        ]},
-        { "type": "paragraph", "text": "To exercise any of these rights, contact us at support@simphonia.pt. We will respond to your request within 30 days, as required by the GDPR." },
-        { "type": "paragraph", "html": "If you believe your data protection rights have been violated, you have the right to lodge a complaint with your national supervisory authority. In Portugal, the supervisory authority is the Comissão Nacional de Proteção de Dados (CNPD) at <a href=\"https://www.cnpd.pt\">www.cnpd.pt</a>." }
-      ]
-    },
-    {
-      "id": "cookies",
-      "title": "8. Cookies & Local Storage",
-      "content": [
-        { "type": "paragraph", "text": "Our website uses minimal, essential cookies and local storage for functionality, including:" },
-        { "type": "list", "items": [
-          "Theme preference (light/dark mode)",
-          "Language selection",
-          "Session management"
-        ]},
-        { "type": "paragraph", "text": "We do not use third-party advertising or tracking cookies. The mobile app uses on-device storage (SharedPreferences and secure storage) for preferences and authentication tokens as described in Section 1.8." }
-      ]
-    },
-    {
-      "id": "children",
-      "title": "9. Children's Privacy",
-      "content": [
-        { "type": "paragraph", "text": "The Service is not directed to children under 16 years of age. We do not knowingly collect personal information from children under 16. If we become aware that we have inadvertently collected data from a child under 16, we will take steps to delete that data as soon as possible. If you believe a child under 16 has provided us with personal data, please contact us at support@simphonia.pt." }
-      ]
-    },
-    {
-      "id": "transfers",
-      "title": "10. International Data Transfers",
-      "content": [
-        { "type": "paragraph", "text": "Your personal data is primarily processed within the European Economic Area (EEA). However, some of our third-party service providers may process data outside the EEA:" },
-        { "type": "list", "items": [
-          "Stripe (United States) — Payment processing, covered by Standard Contractual Clauses (SCCs) and Stripe's Data Processing Agreement",
-          "OpenAI (United States) — AI chat response generation, covered by SCCs and OpenAI's Data Processing Addendum",
-          "Google / Gemini (United States) — AI chat response generation and social login, covered by SCCs and Google's Data Processing Terms",
-          "Sentry (United States) — Error monitoring, covered by SCCs and Sentry's Data Processing Addendum",
-          "Airalo (varies) — eSIM provisioning and activation"
-        ]},
-        { "type": "paragraph", "text": "Where data is transferred outside the EEA, we ensure appropriate safeguards are in place as required by Article 46 of the GDPR, including Standard Contractual Clauses approved by the European Commission." }
-      ]
-    },
-    {
-      "id": "changes",
-      "title": "11. Changes to This Policy",
-      "content": [
-        { "type": "paragraph", "text": "We may update this Privacy Policy from time to time to reflect changes in our data practices, the Service, or applicable law. We will notify you of material changes by:" },
-        { "type": "list", "items": [
-          "Updating the \"Last updated\" date at the top of this page",
-          "Posting a notice on the website or in the app",
-          "Sending an email notification for significant changes (if you have an account)"
-        ]},
-        { "type": "paragraph", "text": "We encourage you to review this Privacy Policy periodically. Your continued use of the Service after changes take effect constitutes acceptance of the updated policy." }
       ]
     },
     {
       "id": "data-controller",
-      "title": "12. Data Controller",
+      "title": "2. Who is responsible for your data",
       "content": [
-        { "type": "paragraph", "text": "The data controller responsible for your personal data is:" },
+        { "type": "paragraph", "text": "Simphonia, a company registered in Portugal and based in Lisbon, is the controller of your personal data. For anything about your data, write to support@simphonia.pt with \"Privacy\" in the subject, or use Support in the app." }
+      ]
+    },
+    {
+      "id": "info-collect",
+      "title": "3. What we collect",
+      "content": [
+        { "type": "heading", "level": 3, "text": "3.1 What you give us" },
         { "type": "list", "items": [
-          "Simphonia",
-          "Lisbon, Portugal",
-          "Email: support@simphonia.pt"
+          "Account: your name and email address, and a profile photo if you sign in with Apple, Google or Facebook (from these we also receive an identifier that links your account; we never receive their passwords)",
+          "Checkout: the email address for your receipt, your country of residence, and a phone number if you choose to give one",
+          "Settings: language, currency, theme, notification and alert preferences, price alerts, favourite destinations and your cart",
+          "Support: your messages to the AI concierge and to our team, your feedback on replies, and your support tickets",
+          "Referrals: your referral code, who used it, and the rewards you have earned"
         ]},
-        { "type": "paragraph", "text": "For any data protection inquiries, you may contact us at the email address above." }
+        { "type": "heading", "level": 3, "text": "3.2 What we create when you buy and use eSIMs" },
+        { "type": "list", "items": [
+          "Orders: what you bought, prices, currency, discount codes, payment status and refunds",
+          "Your eSIMs: the eSIM's number (ICCID), its installation codes, its provider and status, and when it was installed, activated and expires",
+          "Usage: how much data your eSIM has used and has left, as reported by its provider. We do not receive the content of your traffic or the websites you visit",
+          "Auto top-up: the top-up and monthly limit you chose, each charge, and a record of what you agreed to and when",
+          "Payments: Stripe gives us a reference to your payment and, if you save a card for auto top-up, a reference to that card with its brand and last four digits"
+        ]},
+        { "type": "heading", "level": 3, "text": "3.3 What is collected automatically" },
+        { "type": "list", "items": [
+          "Device and app: phone model, operating system, app version, whether your phone supports eSIM, and a push notification token if you allow notifications",
+          "Technical data: IP address and the times of sign-ins and requests, which we use for security, fraud prevention and to tell which country you are in",
+          "Crash reports: if the app crashes, Sentry receives technical details with personal identifiers removed"
+        ]},
+        { "type": "paragraph", "text": "We do not collect your precise location, your contacts or your photos." }
+      ]
+    },
+    {
+      "id": "how-we-use",
+      "title": "4. Why we use it, and our legal bases",
+      "content": [
+        { "type": "list", "items": [
+          "To sell and deliver your eSIMs, add top-ups, process refunds and keep your account running: necessary for our contract with you (GDPR Art. 6(1)(b))",
+          "To charge an auto top-up: our contract, under the agreement you gave when you turned it on",
+          "To send sign-in codes, receipts, eSIM and auto top-up notices, and the usage alerts you chose: our contract",
+          "To answer you through the AI concierge and support tickets: our contract, and our legitimate interest in helping you quickly (Art. 6(1)(f))",
+          "To keep the Service secure and prevent fraud, including referral and payment fraud: our legitimate interests",
+          "To fix crashes and improve the Service: our legitimate interests",
+          "To send offers and travel tips: your consent (Art. 6(1)(a)), which you can withdraw at any time",
+          "To keep tax and accounting records and to respond to lawful requests: legal obligation (Art. 6(1)(c))"
+        ]},
+        { "type": "paragraph", "text": "We do not make decisions about you based solely on automated processing that have legal or similarly significant effects. Refunds, charges and account decisions follow the published rules or are made by our team. They are never decided by the AI concierge." }
+      ]
+    },
+    {
+      "id": "data-sharing",
+      "title": "5. Who we share it with",
+      "content": [
+        { "type": "paragraph", "text": "We share data only with service providers who help us run the Service, under contracts that limit what they can do with it, and with others only where the law requires it:" },
+        { "type": "list", "items": [
+          "Stripe (payments): processes your payment details, receipt email and country, and stores cards you save for auto top-up",
+          "eSIM providers (currently Airalo): receive the plan you bought and our order reference so they can issue your eSIM, then tell us its status and data use. They and the local mobile networks process technical connection data to carry your traffic",
+          "Hosting providers (Vercel, Supabase): run our servers and database",
+          "Email delivery provider: sends our emails",
+          "Google Firebase Cloud Messaging and Apple Push Notification service: deliver push notifications to your phone",
+          "OpenAI and Google (AI concierge): process your chat messages to write replies (section 6)",
+          "Sentry: receives crash reports, with personal identifiers removed",
+          "Apple, Google and Facebook: if you choose to sign in with them",
+          "Professional advisers, and authorities or courts, when the law requires it or to protect our rights and our users",
+          "A buyer or successor, if our business is sold or reorganised, under this policy"
+        ]}
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "6. The AI concierge and your data",
+      "content": [
+        { "type": "paragraph", "text": "When you chat with the AI concierge, we send OpenAI or Google your messages and what they need to answer you: your first name, language and currency, and whether you are signed in. When you ask about your account, we also send the orders, eSIM status or referral details involved. We never send passwords or card numbers." },
+        { "type": "paragraph", "text": "These providers process the messages to generate replies, under their API and data processing terms. We keep chats for 12 months to give you support and to improve answers, and you can ask us to delete them sooner." }
+      ]
+    },
+    {
+      "id": "transfers",
+      "title": "7. Transfers outside Europe",
+      "content": [
+        { "type": "paragraph", "text": "We process your data mainly in the European Economic Area. Some providers, such as Stripe, OpenAI, Google, Apple, Sentry and Vercel, may process it in the United States, and eSIM providers and mobile networks process connection data in the countries you travel to." },
+        { "type": "paragraph", "text": "When data leaves the European Economic Area, we protect it with the safeguards the GDPR requires: the EU-US Data Privacy Framework for certified US providers, and the European Commission's Standard Contractual Clauses. You can ask us for a copy of these safeguards." }
+      ]
+    },
+    {
+      "id": "data-retention",
+      "title": "8. How long we keep it",
+      "content": [
+        { "type": "list", "items": [
+          "Account, settings, eSIMs and usage: while your account is open",
+          "Orders, payments and refunds: 10 years, as Portuguese tax and accounting law requires",
+          "Records of auto top-up agreements and charges: 3 years after the agreement ends",
+          "AI concierge chats: 12 months",
+          "Support tickets: 24 months after they are resolved",
+          "Crash reports: 90 days",
+          "Marketing consent records: while your consent lasts, plus 3 years as proof"
+        ]},
+        { "type": "paragraph", "text": "When you delete your account, we remove your personal data from our active systems within 30 days, apart from what the law requires us to keep, which we keep only for that purpose." }
+      ]
+    },
+    {
+      "id": "your-rights",
+      "title": "9. Your rights and choices",
+      "content": [
+        { "type": "paragraph", "text": "Under the GDPR, you can:" },
+        { "type": "list", "items": [
+          "Access your data and get a copy of it",
+          "Correct it (you can edit your name in the app)",
+          "Delete it (you can delete your account in the app)",
+          "Restrict how we use it, or object to processing based on our legitimate interests",
+          "Receive the data you gave us in a machine-readable format",
+          "Withdraw consent at any time, for example by turning off marketing in the app or using the unsubscribe link. This does not affect what we did before"
+        ]},
+        { "type": "paragraph", "text": "To use your rights, write to support@simphonia.pt. We reply within one month, and we may ask you to confirm your identity first." },
+        { "type": "paragraph", "html": "You can also complain to a data protection authority. In Portugal, that is the Comissão Nacional de Proteção de Dados (CNPD) at <a href=\"https://www.cnpd.pt\">www.cnpd.pt</a>; you can also contact the authority where you live." },
+        { "type": "paragraph", "text": "If you live in the United States: we do not sell your personal information or share it for cross-context behavioural advertising, and we honour Global Privacy Control signals. You can ask us to access, correct or delete your data, and we will not treat you differently for doing so." }
+      ]
+    },
+    {
+      "id": "data-security",
+      "title": "10. How we protect it",
+      "content": [
+        { "type": "list", "items": [
+          "All connections are encrypted (TLS), and our providers encrypt stored data",
+          "There are no passwords to steal: email sign-in codes are single-use, expire quickly and are stored only as hashes",
+          "Sign-in tokens are kept in your phone's secure storage (Keychain or Keystore), and expire and rotate automatically",
+          "Card details stay with Stripe",
+          "Access to personal data is limited to the people and systems that need it",
+          "We use rate limiting, check every input, remove sensitive data from error reports and scan our dependencies for vulnerabilities"
+        ]},
+        { "type": "paragraph", "text": "No system is perfectly secure. If a breach puts your data at risk, we will tell you and the authorities as the law requires." }
+      ]
+    },
+    {
+      "id": "cookies",
+      "title": "11. Cookies, tracking and permissions",
+      "content": [
+        { "type": "paragraph", "text": "Our website uses only storage that is essential to make it work, such as remembering your language, theme and sign-in. It uses no advertising or analytics cookies, so there is nothing to opt out of." },
+        { "type": "paragraph", "text": "The app stores your settings and cart on your phone, and your sign-in in its secure storage. It does not use advertising identifiers or track you across other companies' apps and websites. It asks for permission before sending you notifications, and you can change that in your phone's settings at any time." }
+      ]
+    },
+    {
+      "id": "children",
+      "title": "12. Children",
+      "content": [
+        { "type": "paragraph", "text": "Simphonia is for adults: you must be 18 or over (or the age of majority where you live) to have an account. We do not knowingly collect data from children. If you think a child has given us personal data, contact us and we will delete it." }
+      ]
+    },
+    {
+      "id": "changes",
+      "title": "13. Changes to this policy",
+      "content": [
+        { "type": "paragraph", "text": "We update this policy when our Service or the law changes. If a change is important, we tell you by email or in the app before it takes effect. The date at the top shows the current version." }
       ]
     },
     {
       "id": "privacy-contact",
-      "title": "13. Contact Us",
+      "title": "14. Contact us",
       "content": [
-        { "type": "paragraph", "text": "If you have questions about this Privacy Policy, wish to exercise your data protection rights, or have concerns about how we handle your data, contact us at:" },
         { "type": "list", "items": [
-          "Email: support@simphonia.pt",
-          "Website: https://simphonia.pt/support/"
+          "Email: support@simphonia.pt (subject \"Privacy\")",
+          "In the app: Support",
+          "On the web: https://simphonia.pt/support/"
         ]}
       ]
     }

@@ -1,3 +1,4 @@
+import { InlineLinks } from "@/components/legal/inline-links";
 import type { LegalContentBlock, LegalDocument } from "@/data/legal/types";
 
 function ContentBlock({ block }: { block: LegalContentBlock }) {
@@ -13,7 +14,7 @@ function ContentBlock({ block }: { block: LegalContentBlock }) {
     case "paragraph":
       return (
         <p className="mb-4 text-sm leading-relaxed text-muted-foreground">
-          {block.text}
+          {"html" in block ? <InlineLinks html={block.html} /> : block.text}
         </p>
       );
     case "list":
@@ -42,6 +43,7 @@ const dateFormatter = new Intl.DateTimeFormat("en-US", {
   year: "numeric",
   month: "long",
   day: "numeric",
+  timeZone: "UTC",
 });
 
 export function LegalPage({ doc }: { doc: LegalDocument }) {

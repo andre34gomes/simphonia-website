@@ -1,228 +1,253 @@
 {
   "type": "terms",
   "language": "en",
-  "lastUpdated": "2026-05-04",
+  "lastUpdated": "2026-11-01",
   "title": "Terms of Service",
   "heroLabel": "Legal",
   "heroHeading1": "Terms of",
   "heroHeading2": "Service",
-  "intro": "These Terms of Service (\"Terms\") govern your use of the Simphonia mobile application, website, and related services (collectively, the \"Service\") operated by Simphonia, a company registered in Portugal (\"we\", \"us\", \"our\"). By accessing or using the Service, you agree to be bound by these Terms. If you are a consumer in the European Union, these Terms do not affect your statutory rights under applicable EU consumer protection law.",
+  "intro": "These terms are the agreement between you and Simphonia, a company registered in Portugal (\"Simphonia\", \"we\", \"us\"), for buying and using eSIM data plans through the Simphonia app and website (the \"Service\"). They are written to be read: the short version is that you buy a data plan in the app, install it before or during your trip, and can get a full refund until you install it. Nothing in these terms limits the rights you have as a consumer under the law of the country where you live.",
   "sections": [
     {
       "id": "acceptance",
-      "title": "1. Acceptance of Terms",
+      "title": "1. About these terms",
       "content": [
-        { "type": "paragraph", "html": "By creating an account, making a purchase, or otherwise using the Service, you acknowledge that you have read, understood, and agree to be bound by these Terms and our <a href=\"/privacy/\">Privacy Policy</a>. If you do not agree, do not use the Service." },
-        { "type": "paragraph", "text": "You must be at least 16 years of age to use the Service. By using the Service, you represent and warrant that you meet this age requirement." }
+        { "type": "paragraph", "html": "You accept these terms when you create an account or buy a plan. Our <a href=\"/privacy/\">Privacy Policy</a> explains how we handle your personal data. Each plan's page shows what that plan includes (destinations, data, days, fair use and price), and that information forms part of your agreement for that plan." },
+        { "type": "paragraph", "text": "If something in these terms conflicts with what a plan's page or checkout told you before you paid, what you were told for that purchase applies." }
       ]
     },
     {
-      "id": "description",
-      "title": "2. Description of Service",
+      "id": "eligibility",
+      "title": "2. Who can use Simphonia",
       "content": [
-        { "type": "paragraph", "text": "Simphonia provides a platform for purchasing and managing eSIM (embedded SIM) data plans for use while traveling internationally. The Service includes:" },
         { "type": "list", "items": [
-          "Browsing and purchasing eSIM data plans for 200+ countries and regions",
-          "eSIM profile installation, management, and usage monitoring",
-          "Top-up of eligible active eSIM plans",
-          "Account management, profile settings, and order history",
-          "Shopping cart with multi-plan checkout",
-          "Saving favorite destinations for quick access",
-          "Customer support via AI-powered chat assistant and human support agents",
-          "Support ticket system for issue tracking and resolution",
-          "Referral program with discount rewards for inviting friends",
-          "Discount and promotional codes during checkout"
+          "You must be at least 18 years old, or the age of majority where you live if that is higher, to create an account and buy plans",
+          "Plans are for your own personal use or for people you travel with; they may not be resold",
+          "Each account belongs to one person. Keep your sign-in secure and tell us straight away if you think someone else has used your account"
         ]}
       ]
     },
     {
       "id": "registration",
-      "title": "3. Account Registration & Authentication",
+      "title": "3. Your account",
       "content": [
-        { "type": "paragraph", "text": "To access certain features of the Service (such as purchasing plans, viewing order history, and using the referral program), you must create an account. You may register using:" },
+        { "type": "paragraph", "text": "You can browse destinations, compare plans and talk to the AI concierge without an account. To buy, manage eSIMs, top up, request refunds or invite friends, you need one. You can sign in with:" },
         { "type": "list", "items": [
-          "Email address and a single-use verification code sent by email",
+          "Your email address, with a one-time code we email you (there is no password to remember or leak)",
+          "Sign in with Apple",
           "Google Sign-In",
-          "Facebook Login",
-          "Sign in with Apple"
+          "Facebook Login"
         ]},
-        { "type": "paragraph", "text": "When using social login, we receive limited profile information (name, email address, and profile photo) from the provider as described in our Privacy Policy." },
-        { "type": "paragraph", "text": "You agree to:" },
+        { "type": "paragraph", "text": "When you use Apple, Google or Facebook, we receive only your name, email address, profile photo and an identifier from that provider. Please keep your details accurate, as we send your eSIMs and receipts to your email address." }
+      ]
+    },
+    {
+      "id": "description",
+      "title": "4. What we sell",
+      "content": [
+        { "type": "paragraph", "text": "Simphonia sells prepaid, data-only eSIM plans for travel in more than 200 destinations: plans for one country, for a region, and global plans. Plans come with a fixed amount of data or as Unlimited plans with fair use (section 8). They do not include a phone number, calls or SMS." },
+        { "type": "paragraph", "text": "Plans are sold in the Simphonia app for iOS and Android. On the website you can explore destinations and plans; to buy, you continue in the app, where you can install your eSIM in a few taps." },
+        { "type": "paragraph", "text": "Your connection runs on local mobile networks, through wholesale eSIM providers we select for each plan (such as Airalo). We choose the provider for every purchase, and the provider of a new eSIM may differ from a previous one, but the destinations, data, days and fair use shown for the plan are always what you get. Top-ups are added through the provider that issued your eSIM." }
+      ]
+    },
+    {
+      "id": "device",
+      "title": "5. Your phone",
+      "content": [
         { "type": "list", "items": [
-          "Provide accurate and complete registration information",
-          "Verify your email address when requested",
-          "Maintain the security of your account credentials",
-          "Notify us immediately of any unauthorized access to your account",
-          "Accept responsibility for all activities that occur under your account"
-        ]},
-        { "type": "heading", "level": 3, "text": "3.1 Guest Access" },
-        { "type": "paragraph", "text": "You may browse eSIM plans and interact with the AI chat assistant without creating an account. However, purchasing plans, viewing order history, accessing the referral program, and using other authenticated features requires a registered account." }
+          "Your phone must support eSIM and must not be locked to a mobile network. Please check before you buy: the app helps you check, and our support team can too",
+          "An eSIM is installed on one phone. Once installed, it usually cannot be moved to another phone",
+          "Keep the eSIM on your phone until your plan has ended. If you delete it, it may not be possible to install it again, and a deleted eSIM cannot be refunded",
+          "Some apps and services ask for a phone number to verify you. A data-only eSIM does not have one; your usual SIM can stay on for calls and texts"
+        ]}
       ]
     },
     {
       "id": "purchases",
-      "title": "4. Purchases & Payments",
+      "title": "6. Buying a plan",
       "content": [
-        { "type": "heading", "level": 3, "text": "4.1 Pricing & Currency" },
-        { "type": "paragraph", "text": "All prices are displayed in the currency you select within the app. Simphonia supports multiple currencies including USD, EUR, GBP, JPY, AUD, CAD, CHF, CNY, SEK, NZD, and BRL. Prices may vary based on destination, data amount, validity period, and the selected currency. The final price is confirmed at checkout before payment." },
-        { "type": "heading", "level": 3, "text": "4.2 Payment Processing" },
-        { "type": "paragraph", "text": "Payments are processed securely through Stripe, a PCI-DSS Level 1 certified payment processor. We accept all major credit and debit cards, as well as Apple Pay and Google Pay where available. We do not store your full payment card details on our servers — all payment data is handled directly by Stripe." },
-        { "type": "heading", "level": 3, "text": "4.3 Discount & Promotional Codes" },
-        { "type": "paragraph", "text": "Discount codes and promotional offers may be applied at checkout. Discount codes are subject to availability, validity periods, and usage limits. We reserve the right to modify or withdraw promotional offers at any time. Discount codes cannot be combined unless explicitly stated." },
-        { "type": "heading", "level": 3, "text": "4.4 Referral Program" },
-        { "type": "paragraph", "text": "Registered users may participate in our referral program by sharing their unique referral code. When a referred user makes their first purchase, both the referrer and the referred user may receive a discount reward, subject to the current referral program terms. Referral rewards are issued as discount codes and cannot be exchanged for cash. We reserve the right to modify, suspend, or terminate the referral program at any time." },
-        { "type": "heading", "level": 3, "text": "4.5 Refund Policy" },
-        { "type": "paragraph", "text": "Refunds are available under the following conditions:" },
-        { "type": "list", "items": [
-          "Unused eSIM: Full refund within 30 days of purchase if the eSIM has not been installed or activated",
-          "Technical issues: If we are unable to deliver a working eSIM profile, you are entitled to a full refund or replacement at no additional cost",
-          "Used eSIM: Once data has been consumed, refunds are evaluated on a case-by-case basis",
-          "EU consumers: If you are a consumer in the European Union, you have the right to withdraw from a purchase within 14 days. However, by purchasing and using a digital eSIM that is delivered immediately, you acknowledge and agree that you lose the right of withdrawal once the eSIM profile has been delivered and provisioned"
-        ]},
-        { "type": "paragraph", "text": "To request a refund, contact our support team through the app or at support@simphonia.pt." },
-        { "type": "heading", "level": 3, "text": "4.6 Order Confirmation" },
-        { "type": "paragraph", "text": "After a successful purchase, you will receive an order confirmation via email. Your eSIM profile(s) will be available in the app under your purchase history and eSIM management section." }
+        { "type": "heading", "level": 3, "text": "6.1 Prices" },
+        { "type": "paragraph", "text": "Prices are shown in the currency you choose in the app (USD, EUR, GBP, JPY, AUD, CAD, CHF, CNY, SEK, NZD or BRL). The price at checkout is the total you pay, including any taxes that apply, and you see it before you pay. Prices can change, but a change never affects a plan you have already bought." },
+        { "type": "heading", "level": 3, "text": "6.2 Paying" },
+        { "type": "paragraph", "text": "Payments are handled by Stripe, a PCI DSS Level 1 certified payment provider. You can pay by credit or debit card, and with Apple Pay or Google Pay where available. We never see or store your full card number." },
+        { "type": "heading", "level": 3, "text": "6.3 Your order" },
+        { "type": "paragraph", "text": "Your purchase is confirmed once your payment succeeds. We then email you a confirmation with your order number, and your eSIM appears in My eSIMs in the app." },
+        { "type": "heading", "level": 3, "text": "6.4 Discount codes" },
+        { "type": "paragraph", "text": "You can use one code per order. Each code shows its value, how long it is valid and any minimum spend. Codes have no cash value and cannot be exchanged or transferred." },
+        { "type": "heading", "level": 3, "text": "6.5 Mistakes in a price" },
+        { "type": "paragraph", "text": "If a plan was clearly shown at the wrong price by mistake, we may cancel the purchase before you install the eSIM. If we do, we refund you in full and tell you why." }
       ]
     },
     {
       "id": "esim-terms",
-      "title": "5. eSIM Service Terms",
+      "title": "7. Delivery, installation and validity",
       "content": [
-        { "type": "heading", "level": 3, "text": "5.1 Device Compatibility" },
-        { "type": "paragraph", "text": "It is your responsibility to ensure your device is eSIM-compatible and carrier-unlocked before purchasing. Simphonia is not liable for purchases made for incompatible devices. You can check device compatibility information in our FAQ section or by contacting support." },
-        { "type": "heading", "level": 3, "text": "5.2 eSIM Delivery & Installation" },
-        { "type": "paragraph", "text": "eSIM profiles are delivered digitally and are typically available within minutes of a successful purchase. Installation is performed via a QR code or manual activation code provided in the app. Each eSIM profile can only be installed on one device and cannot be transferred to another device once installed." },
-        { "type": "heading", "level": 3, "text": "5.3 Activation & Validity" },
-        { "type": "paragraph", "text": "Depending on the plan, an eSIM may activate upon first data use or upon installation. The validity period begins at the time of activation. Once expired, any remaining unused data is forfeited and cannot be recovered or refunded." },
-        { "type": "heading", "level": 3, "text": "5.4 Top-Up" },
-        { "type": "paragraph", "text": "Certain active eSIM plans may be eligible for top-up, allowing you to purchase additional data. Top-up availability depends on the plan and the eSIM provider. Top-up purchases are non-refundable once the additional data has been applied." },
-        { "type": "heading", "level": 3, "text": "5.5 Service Availability & Coverage" },
-        { "type": "paragraph", "text": "While we strive for reliable coverage, mobile data service is dependent on local network operators and may be affected by network congestion, maintenance, weather, geographic factors, or other circumstances outside our control. Coverage and speeds are not guaranteed." },
-        { "type": "heading", "level": 3, "text": "5.6 Fair Usage" },
-        { "type": "paragraph", "text": "All plans are subject to fair usage policies. Plans are intended for personal, non-commercial use and may not be resold, redistributed, or used for commercial purposes. We reserve the right to suspend service for accounts that violate fair usage policies." }
+        { "type": "list", "items": [
+          "Delivery: your eSIM is usually ready in My eSIMs within minutes of paying. If it takes longer, the app shows that it is being prepared until it is ready",
+          "Installation: install it in the app, by QR code or with the manual code shown in the app. You can install it before you leave; it waits until you arrive",
+          "When your plan starts: when your eSIM first connects to a network in a destination the plan covers, not when you buy or install it",
+          "When it ends: a plan ends when its days are over. On a plan with a fixed amount of data, using all the data ends your data until you top up",
+          "Data or days left when a plan ends cannot be carried over or refunded",
+          "Speed and coverage depend on the local network and on where you are. They can be affected by congestion, maintenance or places with poor signal, which are outside our control"
+        ]}
+      ]
+    },
+    {
+      "id": "fair-use",
+      "title": "8. Unlimited plans and fair use",
+      "content": [
+        { "type": "paragraph", "text": "Unlimited plans give you data for every day of the plan. Each Unlimited plan's page states its fair use before you buy: how much data you can use each day at full speed, and the reduced speed for the rest of that day. Full speed comes back the next day." },
+        { "type": "paragraph", "text": "All plans are for normal personal use: browsing, maps, messaging, calls and video in apps, streaming, and sharing your connection with your own devices, although some networks limit sharing. Using a plan in equipment that sends traffic automatically and continuously (for example SIM boxes, servers or mining), or reselling it, is not allowed. If a plan is used this way, we will contact you and may limit or suspend it." }
+      ]
+    },
+    {
+      "id": "top-ups",
+      "title": "9. Top-ups",
+      "content": [
+        { "type": "paragraph", "text": "You can add data to an eSIM you already have, in the app, without a new QR code. A top-up is added to the same eSIM the moment you pay. Its data is added to what you have left, and if the top-up lasts longer than the days you have left, your eSIM is extended to match." },
+        { "type": "paragraph", "text": "Because a top-up is delivered at once at your request, it cannot be cancelled after it is added. Section 11.3 describes the exceptions." }
+      ]
+    },
+    {
+      "id": "auto-top-up",
+      "title": "10. Auto top-up",
+      "content": [
+        { "type": "paragraph", "text": "Auto top-up is optional and off unless you turn it on, separately for each eSIM, in the app. When you turn it on, you choose the top-up and a monthly limit, save a card, and agree to the terms shown right next to the button. In short:" },
+        { "type": "list", "items": [
+          "When it charges: when the eSIM runs low. On a plan with a fixed amount of data, that is when about a fifth of the top-up's data is left. On an Unlimited plan, it is in the plan's last 24 hours",
+          "How much: the price of the top-up you chose, shown when you turned it on, charged to the card you saved",
+          "Limits: never more top-ups in a month than the limit you set (one to five), and never more than one every six hours",
+          "Price changes: if the top-up's price goes up, we do not charge you. Auto top-up pauses and asks you to confirm the new price",
+          "Problems with your card: if a charge is declined or your bank asks you to confirm it, auto top-up pauses and tells you, so you are never charged twice by surprise",
+          "Receipts: you get an email after every charge",
+          "Turning it off: one tap on the eSIM's page in the app, at any time. It stops at once, and it also stops when your plan ends or you delete your account",
+          "Refund promise: if you have not used any of the data an automatic top-up added, tell us within 14 days of the charge and we refund it in full"
+        ]},
+        { "type": "paragraph", "text": "We keep a record of what you agreed to, and when, for as long as the law requires. We will tell you at least 30 days in advance about any change to how auto top-up works." }
+      ]
+    },
+    {
+      "id": "refunds",
+      "title": "11. Refunds and your right of withdrawal",
+      "content": [
+        { "type": "heading", "level": 3, "text": "11.1 Full refund until you install" },
+        { "type": "paragraph", "text": "Changed your plans? You can refund an eSIM in the app, in full and to the card that paid, at any time before you install it, for up to 30 days after you buy it. There is no form, no fee and no store credit. If your order used a discount, you get back what you paid for that eSIM. The refunded eSIM is cancelled and cannot be installed. Refunds usually reach your card within 5 to 10 business days." },
+        { "type": "heading", "level": 3, "text": "11.2 Our connection guarantee" },
+        { "type": "paragraph", "text": "If your eSIM cannot connect in a destination its plan covers, tell us through Get help in the app while your plan is valid. If we cannot get you online, we refund you in full, even if you have already installed the eSIM." },
+        { "type": "heading", "level": 3, "text": "11.3 Your right of withdrawal (EU and UK)" },
+        { "type": "paragraph", "text": "If you are a consumer in the EU or the UK, the law gives you 14 days from purchase to withdraw from a contract. For an eSIM you have not installed, the refund in 11.1 covers this and goes further: it lasts 30 days." },
+        { "type": "paragraph", "text": "When you buy, you ask us to deliver your eSIM straight away and acknowledge that once you install it, the right of withdrawal no longer applies to that eSIM (Article 16(m) of Directive 2011/83/EU). The same applies to a top-up once it has been added. This does not affect the connection guarantee, the auto top-up refund promise in section 10, or your rights if the service is faulty (section 17)." },
+        { "type": "heading", "level": 3, "text": "11.4 How to ask" },
+        { "type": "paragraph", "text": "Use Request a refund on the eSIM's page in the app, or contact us (section 21). We refund to the payment method you used and never charge for a refund." }
+      ]
+    },
+    {
+      "id": "referrals",
+      "title": "12. Inviting friends",
+      "content": [
+        { "type": "paragraph", "text": "You can share your referral code with friends. A friend who uses it on their first purchase gets a discount on their first eSIM, worth about US$5 in their currency (the app shows the exact amount). You get a reward of the same value:" },
+        { "type": "list", "items": [
+          "once your friend's eSIM has been installed for 72 hours, or once their order can no longer be refunded (30 days after purchase), whichever comes first",
+          "not at all if every eSIM of their order is refunded, or if you delete your account before then"
+        ]},
+        { "type": "paragraph", "text": "Your reward is a code you can use on a future purchase. It is valid for 6 months and has a minimum spend, both shown with the code. Rewards have no cash value and cannot be transferred. Each referral code can be used by up to 5 friends." },
+        { "type": "paragraph", "text": "Self-referrals, multiple or fake accounts, spam and other ways of gaming the programme are not allowed. If we find them, we cancel the discounts and rewards involved. We may change or end the programme, but rewards you have already earned stay valid." }
       ]
     },
     {
       "id": "ai-chat",
-      "title": "6. AI Chat Assistant",
+      "title": "13. AI concierge",
       "content": [
-        { "type": "paragraph", "text": "The Service includes an AI-powered chat assistant designed to help you find suitable eSIM plans, answer frequently asked questions, and provide general support. The AI assistant is powered by third-party large language model providers (currently OpenAI and Google Gemini)." },
-        { "type": "paragraph", "text": "Please be aware that:" },
+        { "type": "paragraph", "text": "The chat labelled AI concierge is an artificial intelligence system, not a person. Its replies are generated by AI models from OpenAI and Google, using our plans, your preferences and, when you ask about your account, your own orders and eSIMs." },
         { "type": "list", "items": [
-          "AI responses are generated automatically and may not always be accurate or complete",
-          "The AI assistant should not be relied upon for critical decisions — for complex issues, please contact our human support team",
-          "Chat conversations may be reviewed to improve service quality",
-          "Do not share sensitive personal information (such as sign-in codes or full payment details) in the chat",
-          "The AI assistant can perform certain actions on your behalf (such as adding items to your cart) when you explicitly request it"
+          "It can make mistakes. Before you buy, check the details on the plan's page: the page and checkout are what count",
+          "It only acts when you ask it to, for example by adding a plan to your cart. It cannot pay, charge you or refund you",
+          "People are always available: open a support ticket in the app and our team will reply",
+          "Please do not share passwords, card numbers or other sensitive information in the chat"
         ]}
       ]
     },
     {
       "id": "communications",
-      "title": "7. Communications & Marketing",
+      "title": "14. Messages we send",
       "content": [
-        { "type": "paragraph", "text": "By using the Service, you agree to receive transactional communications related to your account and purchases, including:" },
-        { "type": "list", "items": [
-          "Welcome email upon registration",
-          "Email verification upon registration",
-          "Order confirmation emails",
-          "Sign-in verification emails",
-          "Support ticket reply notifications",
-          "Referral reward notifications"
-        ]},
-        { "type": "paragraph", "text": "You may also opt in to receive marketing emails about promotions, new features, and travel tips. Marketing emails are optional and you can opt out at any time through your profile settings in the app or by using the unsubscribe link in any marketing email. Opting out of marketing emails does not affect transactional communications." }
-      ]
-    },
-    {
-      "id": "ip",
-      "title": "8. Intellectual Property",
-      "content": [
-        { "type": "paragraph", "text": "The Service, including its design, logos, brand name, text, graphics, user interface, software, and underlying technology, is owned by Simphonia and protected by Portuguese, European Union, and international intellectual property laws. You may not reproduce, modify, distribute, reverse engineer, or create derivative works based on any part of the Service without our prior written consent." }
+        { "type": "paragraph", "text": "We send the messages needed to provide the Service: sign-in codes, order confirmations, eSIM and top-up receipts, auto top-up notices, replies to your support tickets and referral rewards. Depending on your settings, we also send alerts when your data is running low or your plan is about to end." },
+        { "type": "paragraph", "text": "Offers and travel tips are sent only if you agree to receive them, and you can stop them at any time in the app or with the unsubscribe link in any marketing email. You can manage push notifications in the app and in your phone's settings." }
       ]
     },
     {
       "id": "prohibited",
-      "title": "9. Prohibited Uses",
+      "title": "15. Acceptable use",
       "content": [
-        { "type": "paragraph", "text": "You agree not to:" },
+        { "type": "paragraph", "text": "Please do not:" },
         { "type": "list", "items": [
-          "Use the Service for any unlawful purpose or in violation of any applicable local, national, or international law",
-          "Attempt to interfere with, disrupt, or compromise the security or integrity of the Service",
-          "Reverse engineer, decompile, disassemble, or otherwise attempt to derive the source code of the Service",
-          "Use automated systems, bots, scrapers, or similar tools to access the Service without our express permission",
-          "Impersonate another person, entity, or misrepresent your affiliation with any person or entity",
-          "Resell, commercially redistribute, or sublicense eSIM plans or any part of the Service",
-          "Abuse the referral program or discount system (e.g., self-referrals, creating multiple accounts to obtain additional rewards)",
-          "Share, transfer, or sell your account credentials to any third party",
-          "Circumvent or attempt to circumvent any security measures, rate limits, or access controls"
+          "Use the Service or a plan for anything unlawful, or to harm others",
+          "Resell plans or eSIMs, or use them commercially or in automated equipment (section 8)",
+          "Interfere with, overload or try to break the security of the Service or of mobile networks",
+          "Use bots, scrapers or other automated tools on the Service without our written permission",
+          "Copy, reverse engineer or decompile the app",
+          "Pretend to be someone else, or use someone else's payment method without permission",
+          "Abuse discount codes or the referral programme (section 12)"
         ]}
-      ]
-    },
-    {
-      "id": "liability",
-      "title": "10. Limitation of Liability",
-      "content": [
-        { "type": "paragraph", "text": "To the maximum extent permitted by applicable law, Simphonia shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from or related to your use of the Service, including but not limited to loss of data, loss of profits, or service interruptions." },
-        { "type": "paragraph", "text": "Our total aggregate liability for any claims arising from the Service shall not exceed the amount you have paid to Simphonia in the twelve (12) months preceding the event giving rise to the claim." },
-        { "type": "paragraph", "text": "Nothing in these Terms excludes or limits our liability for death or personal injury caused by negligence, fraud or fraudulent misrepresentation, or any other liability that cannot be excluded or limited under applicable law." }
-      ]
-    },
-    {
-      "id": "warranties",
-      "title": "11. Disclaimer of Warranties",
-      "content": [
-        { "type": "paragraph", "text": "The Service is provided \"as is\" and \"as available\" without warranties of any kind, whether express or implied, including but not limited to implied warranties of merchantability, fitness for a particular purpose, and non-infringement." },
-        { "type": "paragraph", "text": "We do not warrant that the Service will be uninterrupted, error-free, secure, or free of harmful components. We do not warrant the accuracy, reliability, or completeness of any content provided through the Service, including AI-generated responses." }
-      ]
-    },
-    {
-      "id": "modifications",
-      "title": "12. Modifications to Terms",
-      "content": [
-        { "type": "paragraph", "text": "We may update these Terms from time to time to reflect changes in our Service, legal requirements, or business practices. We will notify you of material changes by updating the \"Last updated\" date and, where appropriate, by sending you an email notification. Continued use of the Service after changes take effect constitutes acceptance of the revised Terms. If you do not agree with the updated Terms, you should stop using the Service and delete your account." }
       ]
     },
     {
       "id": "termination",
-      "title": "13. Termination & Account Deletion",
+      "title": "16. Suspension and closing your account",
       "content": [
-        { "type": "paragraph", "text": "We may suspend or terminate your account at our discretion if you violate these Terms or engage in prohibited activities. In the event of termination for cause, any unused eSIM plans may be forfeited." },
-        { "type": "paragraph", "text": "You may delete your account at any time through the Profile Settings page in the app. Account deletion is permanent and will result in:" },
+        { "type": "paragraph", "text": "You can stop using the Service at any time, and delete your account in the app (Profile, then Delete account) or by writing to us. Before you do, install or refund any eSIM you have not installed: once your account is deleted, you can no longer see, top up or refund your eSIMs in the app. Installed eSIMs keep working until their plans end. Deleting your account also turns off auto top-up and cancels referral rewards that have not been released." },
+        { "type": "paragraph", "text": "We may suspend or close an account that breaks these terms in a serious way, such as fraud, resale or network abuse. Where we can, we warn you first and give you a chance to explain. If we close your account for reasons that are not your fault, we refund any plan you have not used." }
+      ]
+    },
+    {
+      "id": "liability",
+      "title": "17. Our responsibility to you",
+      "content": [
+        { "type": "paragraph", "text": "The law requires the eSIMs and services we provide to match their description and work as promised. In Portugal, these rules are set out in Decree-Law 84/2021. If they do not, you are entitled to have the problem fixed or, if that is not possible, to a price reduction or a refund. These rights come on top of our refund promises." },
+        { "type": "paragraph", "text": "We are responsible for loss or damage you suffer that is a foreseeable result of us breaking these terms or failing to use reasonable care. We are not responsible for:" },
         { "type": "list", "items": [
-          "Removal of your personal data from our active systems (subject to legal retention obligations)",
-          "Loss of access to any purchased but unused eSIM plans",
-          "Cancellation of any unredeemed referral rewards",
-          "Deletion of your order history, favorites, and preferences"
+          "Loss caused by events outside our reasonable control, such as a local network outage",
+          "Loss caused by using an incompatible or network-locked phone, or by deleting your eSIM",
+          "Business losses, such as lost profit or lost opportunities"
         ]},
-        { "type": "paragraph", "text": "You may also request account deletion by contacting support@simphonia.pt." }
+        { "type": "paragraph", "text": "Except where the law does not allow a limit, our total responsibility for a purchase is limited to the amount you paid for it. Nothing in these terms limits our responsibility for death or personal injury caused by our negligence, for fraud, or for anything else the law does not allow us to limit." }
+      ]
+    },
+    {
+      "id": "ip",
+      "title": "18. Our app and content",
+      "content": [
+        { "type": "paragraph", "text": "The Simphonia name, logo, app, website, designs and content belong to us or to our licensors. You may use them to use the Service, but you may not copy, modify or distribute them without our written permission." }
+      ]
+    },
+    {
+      "id": "modifications",
+      "title": "19. Changes to these terms",
+      "content": [
+        { "type": "paragraph", "text": "We may update these terms when the Service, the law or our providers change. We tell you about important changes by email or in the app before they take effect: at least 30 days before for changes that affect you negatively. Changes never apply to plans you have already bought. If you do not agree with a change, you can delete your account before it takes effect. The date at the top shows the current version." }
       ]
     },
     {
       "id": "governing-law",
-      "title": "14. Governing Law & Dispute Resolution",
+      "title": "20. Law, complaints and disputes",
       "content": [
-        { "type": "paragraph", "text": "These Terms are governed by and construed in accordance with the laws of Portugal, without regard to conflict of law provisions." },
-        { "type": "paragraph", "text": "If you are a consumer residing in the European Union, you also benefit from any mandatory provisions of the consumer protection law of your country of residence. Nothing in these Terms affects your rights as a consumer under applicable EU law." },
-        { "type": "paragraph", "html": "For EU consumers, you may also submit disputes to the European Commission's Online Dispute Resolution platform at <a href=\"https://ec.europa.eu/consumers/odr\">https://ec.europa.eu/consumers/odr</a>." },
-        { "type": "paragraph", "text": "Any disputes not resolved amicably shall be submitted to the exclusive jurisdiction of the courts of Lisbon, Portugal, subject to any mandatory consumer protection jurisdiction rules applicable to you." }
-      ]
-    },
-    {
-      "id": "severability",
-      "title": "15. Severability",
-      "content": [
-        { "type": "paragraph", "text": "If any provision of these Terms is found to be invalid, illegal, or unenforceable by a court of competent jurisdiction, that provision shall be modified to the minimum extent necessary to make it enforceable, or if modification is not possible, severed. The remaining provisions shall continue in full force and effect." }
+        { "type": "paragraph", "text": "These terms are governed by Portuguese law. If you are a consumer, you also keep the protection of the mandatory consumer laws of the country where you live, and you can bring a claim in the courts of that country or in Portugal." },
+        { "type": "paragraph", "text": "If something goes wrong, please contact us first (section 21). We answer complaints as quickly as we can, and always within 15 working days." },
+        { "type": "paragraph", "html": "You can also file a complaint in Portugal's electronic complaints book (Livro de Reclamações Eletrónico) at <a href=\"https://www.livroreclamacoes.pt\">www.livroreclamacoes.pt</a>." },
+        { "type": "paragraph", "html": "If we cannot settle a dispute, you can turn to an alternative dispute resolution entity: the Centro Nacional de Informação e Arbitragem de Conflitos de Consumo (CNIACC), at <a href=\"https://www.cniacc.pt\">www.cniacc.pt</a>, or the Centro de Arbitragem de Conflitos de Consumo de Lisboa, at <a href=\"https://www.centroarbitragemlisboa.pt\">www.centroarbitragemlisboa.pt</a>. You can find more information on the Portal do Consumidor at <a href=\"https://www.consumidor.gov.pt\">www.consumidor.gov.pt</a>. If you live in another EU country, the European Consumer Centre in your country can also help for free." }
       ]
     },
     {
       "id": "terms-contact",
-      "title": "16. Contact",
+      "title": "21. Contact us",
       "content": [
-        { "type": "paragraph", "text": "For questions about these Terms, contact us at:" },
+        { "type": "paragraph", "text": "We are Simphonia, a company registered in Portugal, based in Lisbon. You can reach us:" },
         { "type": "list", "items": [
-          "Email: support@simphonia.pt",
-          "Website: https://simphonia.pt/support/"
-        ]}
+          "In the app: Support, where the AI concierge answers in seconds and our team answers tickets",
+          "By email: support@simphonia.pt",
+          "On the web: https://simphonia.pt/support/"
+        ]},
+        { "type": "paragraph", "text": "If any part of these terms is found to be invalid, the rest still applies. If we do not enforce a right straight away, we can still enforce it later." }
       ]
     }
   ]

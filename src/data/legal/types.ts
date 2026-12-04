@@ -1,14 +1,16 @@
 /**
- * Shared schema for legal documents (privacy.json, terms.json).
- * Kept intentionally simple: three content block types are enough to
- * express both documents without any rich-text/markdown parsing.
+ * Shared schema for legal documents (privacy.json, terms.json), mirrored
+ * byte-for-byte from the backend (simphonia-be, src/main/resources/legal/);
+ * run `npm run check:legal` after syncing. A paragraph carries either plain
+ * `text` or `html` whose only markup is `<a href="...">` links.
  */
 export type LegalContentBlock =
   | { type: "heading"; level: 3 | 4; text: string }
   | { type: "paragraph"; text: string }
+  | { type: "paragraph"; html: string }
   | { type: "list"; items: string[] };
 
-export interface LegalSection {
+interface LegalSection {
   id: string;
   title: string;
   content: LegalContentBlock[];

@@ -47,6 +47,17 @@ Simphonia Flutter app running on an Android emulator (captured via `adb shell sc
 not stock imagery or mockups. If the app's UI changes, re-capture and replace these files
 directly — file names are referenced by path throughout `src/components/`.
 
+## Legal Content
+
+`src/data/legal/privacy.json` and `terms.json` (rendered by `/privacy` and `/terms`) are
+**mirrored from the backend**, which is the source of truth
+(`simphonia-be/src/main/resources/legal/`, also served to the app). Whenever the backend's
+legal text changes, copy those files here unchanged and verify with:
+
+```bash
+npm run check:legal   # expects a sibling ../simphonia-be checkout, or set LEGAL_SOURCE_DIR
+```
+
 ## Deep-link Pages
 
 `/join` and `/open-in-app` are server-rendered pages
@@ -65,6 +76,7 @@ npm run build      # production build
 npm run start      # run the production build locally
 npm run lint       # eslint
 npm run typecheck  # next typegen + tsc --noEmit
+npm run check:legal # legal JSON matches the backend (see "Legal Content")
 ```
 
 CI (`.github/workflows/ci.yaml`, Node 22) runs lint, typecheck and build on every push/PR to `develop`; Dependabot keeps npm packages and Actions up to date.
