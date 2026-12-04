@@ -3,8 +3,10 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { SiteHeader } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { MotionProvider } from "@/components/motion/motion-provider";
+import { JsonLd } from "@/components/shared/json-ld";
 import { SITE_URL } from "@/lib/site";
 import { canonicalUrl } from "@/lib/seo";
+import { organizationJsonLd, websiteJsonLd } from "@/lib/structured-data";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -39,7 +41,7 @@ export const metadata: Metadata = {
     description:
       "Stay connected in 200+ countries with instant eSIM activation, transparent pricing, and AI-powered support.",
     siteName: "Simphonia",
-    images: [{ url: "/icon-512.png" }],
+    images: [{ url: "/icon-512.png", width: 512, height: 512, alt: "Simphonia logo" }],
     locale: "en_US",
     type: "website",
   },
@@ -64,6 +66,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col bg-background text-foreground">
+        <JsonLd data={organizationJsonLd()} />
+        <JsonLd data={websiteJsonLd()} />
         <MotionProvider>
           <SiteHeader />
           <main className="flex-1">{children}</main>

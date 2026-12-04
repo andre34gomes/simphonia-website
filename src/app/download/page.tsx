@@ -4,7 +4,9 @@ import { DownloadQr } from "@/components/download/download-qr";
 import { DownloadRequirements } from "@/components/download/download-requirements";
 import { DownloadSteps } from "@/components/download/download-steps";
 import { DownloadFinalCta } from "@/components/download/download-final-cta";
+import { JsonLd } from "@/components/shared/json-ld";
 import { canonicalUrl } from "@/lib/seo";
+import { breadcrumbJsonLd } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
   title: "Download",
@@ -16,6 +18,7 @@ export const metadata: Metadata = {
 export default function DownloadPage() {
   return (
     <>
+      <JsonLd data={breadcrumbJsonLd("Download", "/download")} />
       <DownloadHero />
       <DownloadQr />
       <DownloadRequirements />

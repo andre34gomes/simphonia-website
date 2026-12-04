@@ -3,7 +3,9 @@ import { AboutHero } from "@/components/about/about-hero";
 import { AboutStory } from "@/components/about/about-story";
 import { AboutValues } from "@/components/about/about-values";
 import { AboutTeamCta } from "@/components/about/about-team-cta";
+import { JsonLd } from "@/components/shared/json-ld";
 import { canonicalUrl } from "@/lib/seo";
+import { breadcrumbJsonLd } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
   title: "About",
@@ -15,6 +17,7 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
+      <JsonLd data={breadcrumbJsonLd("About", "/about")} />
       <AboutHero />
       <AboutStory />
       <AboutValues />

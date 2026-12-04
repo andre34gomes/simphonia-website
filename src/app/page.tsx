@@ -6,10 +6,13 @@ import { PlanFlexibilitySpotlight } from "@/components/home/plan-flexibility-spo
 import { CheckoutShowcase } from "@/components/home/checkout-showcase";
 import { AiSupportSpotlight } from "@/components/home/ai-support-spotlight";
 import { DownloadCta } from "@/components/home/download-cta";
+import { JsonLd } from "@/components/shared/json-ld";
+import { mobileAppJsonLd } from "@/lib/structured-data";
 
 export default function Home() {
   return (
     <>
+      <JsonLd data={mobileAppJsonLd()} />
       <HeroSection />
       <FeaturesGrid />
       <ScreenshotShowcase />

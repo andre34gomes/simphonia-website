@@ -3,7 +3,10 @@ import { SupportHero } from "@/components/support/support-hero";
 import { SupportFaq } from "@/components/support/support-faq";
 import { SupportContactForm } from "@/components/support/support-contact-form";
 import { SupportChannels } from "@/components/support/support-channels";
+import { JsonLd } from "@/components/shared/json-ld";
+import { SUPPORT_FAQS } from "@/data/support-faqs";
 import { canonicalUrl } from "@/lib/seo";
+import { breadcrumbJsonLd, faqJsonLd } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
   title: "Support",
@@ -15,6 +18,8 @@ export const metadata: Metadata = {
 export default function SupportPage() {
   return (
     <>
+      <JsonLd data={breadcrumbJsonLd("Support", "/support")} />
+      <JsonLd data={faqJsonLd(SUPPORT_FAQS)} />
       <SupportHero />
       <SupportFaq />
       <SupportContactForm />
