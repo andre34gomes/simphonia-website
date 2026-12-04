@@ -1,0 +1,254 @@
+/*
+ * 404 — "Lost in Transit". Restored from the static site (404.html, removed in
+ * the Next.js rebuild) and adapted to the always-dark brand tokens.
+ */
+
+.section {
+  position: relative;
+  display: flex;
+  min-height: calc(100svh - 4rem);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: clamp(2rem, 6vw, 4rem) 1.5rem 3rem;
+  background-image: radial-gradient(circle, rgba(212, 175, 55, 0.1) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.orbGold {
+  top: -22%;
+  left: -18%;
+  width: 720px;
+  height: 720px;
+  background: rgba(212, 175, 55, 0.07);
+  filter: blur(170px);
+}
+
+.orbViolet {
+  right: -14%;
+  bottom: -18%;
+  width: 520px;
+  height: 520px;
+  background: rgba(80, 50, 210, 0.05);
+  filter: blur(150px);
+}
+
+.orbCenter {
+  top: 40%;
+  left: 48%;
+  width: 340px;
+  height: 340px;
+  transform: translateX(-50%);
+  background: rgba(212, 175, 55, 0.04);
+  filter: blur(110px);
+}
+
+.cloud {
+  position: absolute;
+  z-index: 1;
+  color: #fff;
+  opacity: 0.05;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.cloud1 { top: 7%; animation: cloud-drift 42s linear infinite -20s; }
+.cloud2 { top: 20%; animation: cloud-drift 58s linear infinite -14s; }
+.cloud3 { top: 58%; animation: cloud-drift 36s linear infinite -22s; }
+.cloud4 { top: 78%; animation: cloud-drift 50s linear infinite -8s; }
+
+@keyframes cloud-drift {
+  from { transform: translateX(110vw); }
+  to { transform: translateX(-40vw); }
+}
+
+.flightTrack {
+  position: relative;
+  z-index: 2;
+  width: min(740px, 94vw);
+  flex-shrink: 0;
+  margin-bottom: clamp(0.75rem, 2vw, 1.5rem);
+}
+
+.flightSvg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.flightPath {
+  stroke-dasharray: 1600;
+  stroke-dashoffset: 1600;
+  animation: draw-path 2.6s cubic-bezier(0.4, 0, 0.2, 1) 0.6s forwards;
+}
+
+@keyframes draw-path {
+  to { stroke-dashoffset: 0; }
+}
+
+.pinRing {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pin-ring 2.2s ease-out infinite;
+}
+
+.pinRingLate {
+  animation-delay: 0.9s;
+}
+
+@keyframes pin-ring {
+  0% { transform: scale(1); opacity: 0.65; }
+  100% { transform: scale(2.9); opacity: 0; }
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  width: 100%;
+  max-width: 580px;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  animation: fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.35s both;
+}
+
+.pass {
+  display: inline-flex;
+  min-width: 300px;
+  flex-direction: column;
+  overflow: hidden;
+  margin-bottom: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid rgba(245, 243, 239, 0.1);
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.04);
+  box-shadow: var(--shadow-md), 0 0 0 1px rgba(245, 243, 239, 0.06);
+  backdrop-filter: blur(24px);
+  animation: fade-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.2s both;
+}
+
+.passHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.65rem 1.25rem;
+  border-bottom: 1px solid rgba(245, 243, 239, 0.06);
+  background: rgba(212, 175, 55, 0.07);
+}
+
+.passBrand {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--primary);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.passTag,
+.stationLabel,
+.passFooter {
+  color: var(--muted-foreground);
+  text-transform: uppercase;
+}
+
+.passTag { font-size: 0.65rem; letter-spacing: 0.14em; }
+
+.route {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 1.5rem 0.25rem;
+}
+
+.station {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.1rem;
+}
+
+.stationCode {
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  line-height: 1;
+}
+
+.stationUnknown {
+  color: var(--primary);
+  letter-spacing: 0.1em;
+  opacity: 0.45;
+}
+
+.stationLabel { font-size: 0.6rem; letter-spacing: 0.1em; }
+
+.arrow {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  align-items: center;
+  gap: 0.2rem;
+  color: var(--primary);
+  opacity: 0.55;
+}
+
+.arrowLine {
+  height: 1px;
+  flex: 1;
+  background: currentColor;
+}
+
+.passFooter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1.25rem;
+  border-top: 1px dashed rgba(245, 243, 239, 0.1);
+  background: rgba(212, 175, 55, 0.05);
+  font-size: 0.6rem;
+  letter-spacing: 0.14em;
+}
+
+.statusDot {
+  width: 6px;
+  height: 6px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #ef4444;
+  animation: blink 1.6s ease-in-out infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.2; }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 380px) {
+  .pass { width: 100%; min-width: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cloud { animation: none !important; transform: translateX(-15vw); }
+  .flightPath { animation: none; stroke-dashoffset: 0; }
+  .plane { display: none; }
+  .pinRing { animation: none; opacity: 0; }
+  .statusDot { animation: none; }
+}

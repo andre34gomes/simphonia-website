@@ -1,0 +1,75 @@
+.board {
+  display: flex;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.9rem 1.5rem;
+}
+
+.cell {
+  position: relative;
+  display: flex;
+  width: 68px;
+  height: 84px;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px solid rgba(245, 243, 239, 0.1);
+  border-radius: 10px;
+  background: #1e1e21;
+  box-shadow: inset 0 -3px 10px rgba(0, 0, 0, 0.35);
+  color: var(--primary);
+  font-size: 3rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  perspective: 200px;
+  transition: box-shadow 0.4s ease;
+}
+
+/* Split-flap midline */
+.cell::after {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  left: 0;
+  z-index: 1;
+  height: 1px;
+  background: rgba(0, 0, 0, 0.4);
+  content: "";
+}
+
+/* Top-half shine */
+.cell::before {
+  position: absolute;
+  inset: 0 0 50% 0;
+  z-index: 0;
+  border-radius: 10px 10px 0 0;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.04) 0%, transparent 100%);
+  content: "";
+}
+
+.digit {
+  position: relative;
+  z-index: 2;
+}
+
+.flipping {
+  animation: flip 75ms ease-out;
+}
+
+@keyframes flip {
+  from { opacity: 0; transform: rotateX(90deg); }
+  to { opacity: 1; transform: rotateX(0deg); }
+}
+
+.settled {
+  box-shadow: inset 0 -3px 10px rgba(0, 0, 0, 0.35), 0 0 22px rgba(212, 175, 55, 0.22);
+}
+
+@media (max-width: 480px) {
+  .cell { width: 58px; height: 72px; font-size: 2.5rem; }
+}
+
+@media (max-width: 360px) {
+  .board { gap: 0.3rem; padding: 0.75rem 1rem; }
+  .cell { width: 50px; height: 64px; font-size: 2.1rem; }
+}
