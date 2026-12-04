@@ -80,7 +80,7 @@ Two Vercel projects (Hobby-plan friendly, full isolation), both linked to this r
 | Simphonia TEST (mirror of prod) | `simphonia-test` | `develop` | `test.simphonia.pt` |
 | Simphonia PROD | `simphonia-prod` | `develop` | `simphonia.pt` (`www` → 308 to apex) |
 
-There is no `main` branch: both projects build only `develop` (Settings > Git > Ignored Build Step: `[ "$VERCEL_GIT_COMMIT_REF" = "develop" ] && exit 1 || exit 0`), so a merge into `develop` deploys TEST and PROD together, and its **Production** environment holds that environment's values. DNS in Cloudflare (DNS only, not proxied): apex `A 216.198.79.1` + `A 64.29.17.1`, `www` and `test` `CNAME <project-specific>.vercel-dns-017.com` (values shown in Vercel > Domains). `simphonia-test` uses Vercel Authentication on all deployments (including `test.simphonia.pt`), so only team members can open it.
+There is no `main` branch: both projects use `develop` as their production branch (Settings > Git > Production Branch); `simphonia-prod` builds only production deployments of `develop` (Ignored Build Step: `[ "$VERCEL_GIT_COMMIT_REF" != "develop" ] || [ "$VERCEL_ENV" != "production" ]`), so a merge into `develop` deploys TEST and PROD together, and its **Production** environment holds that environment's values. DNS in Cloudflare (DNS only, not proxied): apex `A 216.198.79.1` + `A 64.29.17.1`, `www` and `test` `CNAME <project-specific>.vercel-dns-017.com` (values shown in Vercel > Domains). `simphonia-test` uses Vercel Authentication on all deployments (including `test.simphonia.pt`), so only team members can open it.
 
 Set these variables in Vercel (Settings > Environment Variables), per environment (`NEXT_PUBLIC_*` is inlined at build time):
 
