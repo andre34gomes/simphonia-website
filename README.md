@@ -13,39 +13,40 @@ app for travelers. Built with Next.js (App Router), TypeScript, Tailwind CSS v4,
 ## Getting Started
 
 ```bash
+cp .env.example .env
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to view the site.
+Open [http://localhost:3001](http://localhost:3001) to view the site. The dev server runs on port
+3001 because the backend (`simphonia-be`) uses 3000 locally, which is the dev default for
+`NEXT_PUBLIC_API_BASE`.
 
 ## Project Structure
 
 ```
 src/
-  app/                 Route segments (App Router) — one folder per page
+  app/                  Route segments (App Router): home, about, destinations,
+                        download, how-it-works, support, privacy, terms, plus
+                        robots.ts, sitemap.ts and not-found.tsx
     join/               Referral deep-link landing page
-    open-in-app/        Generic "continue on mobile" deep-link page
+    open-in-app/        "Continue on mobile" page (QR code + store badges)
+    .well-known/        apple-app-site-association + assetlinks.json routes
   components/
-    home/ about/ how-it-works/ support/ destinations/ download/
+    home/ about/ how-it-works/ support/ destinations/ download/ not-found/
     legal/              Shared renderer for Privacy Policy / Terms of Service
     deeplink/           Shared components for the deep-link pages above
-    layout/              Header, footer, nav
+    layout/             Header, footer
+    motion/             Motion provider + scroll reveal
+    shared/             Logo, store badges, JSON-LD
     ui/                 shadcn/ui primitives
-  lib/                  Shared utilities (site config, QR generation, device/UA
-                        sniffing)
-  content/              Structured content (legal JSON, destinations data, etc.)
-public/
-  screenshots/          Live app screenshots (captured via ADB from a running
-                        Flutter build — see "Screenshots" below)
+  data/                 Static content: destinations, features, FAQs, nav,
+                        legal/ (JSON mirrored from the backend)
+  lib/                  Shared utilities (env, site/SEO config, API client, motion
+                        presets, QR generation, device/UA sniffing)
+public/                 Favicon, PWA icons and manifest, store badge SVGs
+scripts/                check-legal-sync.mjs (npm run check:legal)
 ```
-
-## Screenshots
-
-All in-app screenshots under `public/screenshots/` are **real captures** from the
-Simphonia Flutter app running on an Android emulator (captured via `adb shell screencap`),
-not stock imagery or mockups. If the app's UI changes, re-capture and replace these files
-directly — file names are referenced by path throughout `src/components/`.
 
 ## Legal Content
 
@@ -60,10 +61,15 @@ npm run check:legal   # expects a sibling ../simphonia-be checkout, or set LEGAL
 
 ## Deep-link Pages
 
-`/join` and `/open-in-app` are server-rendered pages
-that back the app's universal/deep links. They read the request's `User-Agent` to decide
-whether to auto-redirect (mobile) or show a QR code + store badges (desktop).
-These routes carry referral data, not authentication tokens.
+`/join` and `/open-in-app` are server-rendered, `noindex` pages that back the app's
+universal/deep links. They carry referral data, not authentication tokens.
+
+- `/join?code=…` validates the referral code and reads the request's `User-Agent`: on mobile
+  it tries to open the app (`simphonia://app/join`) and falls back to a store button; on
+  desktop it shows a QR code + store badges.
+- `/open-in-app?action=…&code=…` (used by app deep links/QR codes) always shows a QR code
+  to continue on a phone, plus store badges; with `action=join` the QR encodes the
+  `/join?code=…` link, otherwise the site root.
 
 Account sign-in uses a single-use verification code sent by email, or a linked
 social provider. The code is entered directly in the app.
@@ -71,7 +77,7 @@ social provider. The code is entered directly in the app.
 ## Scripts
 
 ```bash
-npm run dev        # start the dev server
+npm run dev        # start the dev server on http://localhost:3001
 npm run build      # production build
 npm run start      # run the production build locally
 npm run lint       # eslint
@@ -134,7 +140,7 @@ standalone as web fallbacks with QR codes / store badges).
 
 The previous static site shipped translations for 21 locales (`js/i18n/*.json`: ar, cs, de, en,
 es, fa, fr, hi, hu, id, it, ja, ko, nl, pl, pt, ru, tr, uk, vi, zh). This rebuild is **English-only**.
-Re-adding full i18n (e.g. via `next-intl`) is a substantial follow-up project — translating 12
+Re-adding full i18n (e.g. via `next-intl`) is a substantial follow-up project — translating 10
 pages into 20 additional languages — and was intentionally left out of this rebuild rather than
 attempted with unreviewed machine translations. Flagging here as a deliberate scope decision for
 follow-up, not an oversight.
