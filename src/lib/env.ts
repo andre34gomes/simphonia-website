@@ -7,7 +7,7 @@
 // Each variable is read via a literal `process.env.NEXT_PUBLIC_X` access so
 // Next.js can inline it.
 
-export type AppEnv = "development" | "staging" | "production";
+type AppEnv = "development" | "staging" | "production";
 
 const rawEnv = process.env.NEXT_PUBLIC_APP_ENV ?? "development";
 
@@ -15,7 +15,7 @@ if (!["development", "staging", "production"].includes(rawEnv)) {
   throw new Error(`Invalid NEXT_PUBLIC_APP_ENV: "${rawEnv}"`);
 }
 
-export const APP_ENV = rawEnv as AppEnv;
+const APP_ENV = rawEnv as AppEnv;
 export const IS_PRODUCTION = APP_ENV === "production";
 
 const isDeployedBuild = APP_ENV !== "development";

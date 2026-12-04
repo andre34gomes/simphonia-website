@@ -2,9 +2,7 @@
 // (guest auth + support ticket submission). Mirrors the working contract
 // used by the Flutter app and the previous marketing site's contact form.
 
-import { API_BASE as ENV_API_BASE } from "@/lib/env";
-
-export const API_BASE = ENV_API_BASE;
+import { API_BASE } from "@/lib/env";
 
 const GUEST_TOKEN_KEY = "simphonia_guest_token";
 const GUEST_EXPIRY_KEY = "simphonia_guest_expiry";

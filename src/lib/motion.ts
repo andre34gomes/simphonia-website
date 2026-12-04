@@ -2,24 +2,13 @@ import { useReducedMotion } from "motion/react";
 import type { Transition, Variants } from "motion/react";
 
 /**
- * Shared motion vocabulary for JS-driven (Motion) animations. Numerically
- * mirrors the CSS custom properties in `globals.css`'s `@theme` motion-system
- * block so JS and CSS transitions stay in lockstep — update both together.
+ * Route-enter timing, mirroring `--duration-base` and `--ease-in-out-smooth`
+ * in `globals.css` — update both together.
  */
-export const DURATION = {
-  instant: 0.1,
-  micro: 0.18,
-  base: 0.25,
-  slow: 0.4,
-  reveal: 0.6,
-} as const;
-
-export const EASE = {
-  standard: [0.4, 0, 0.2, 1],
-  outExpo: [0.16, 1, 0.3, 1],
-  inOutSmooth: [0.65, 0, 0.35, 1],
-  spring: [0.34, 1.56, 0.64, 1],
-} as const satisfies Record<string, Transition["ease"]>;
+const PAGE_ENTER_TRANSITION = {
+  duration: 0.25,
+  ease: [0.65, 0, 0.35, 1],
+} as const satisfies Transition;
 
 /**
  * Apple "Designing Fluid Interfaces" spring vocabulary (damping ratio +
@@ -35,16 +24,13 @@ export const SPRING = {
   /** Slightly snappier critically damped spring for micro-interactions
    * (button press, hover lift) where response should read as instant. */
   snappy: { type: "spring", bounce: 0, duration: 0.3 },
-  /** Under-damped (damping ~0.8) — reserve for elements that carry visible
-   * momentum into their resting state (e.g. a card settling after a flick). */
-  momentum: { type: "spring", bounce: 0.22, duration: 0.5 },
 } as const satisfies Record<string, Transition>;
 
 /** Re-exported so every reduced-motion check in the app imports from one
  * place. Motion's `MotionConfig reducedMotion="user"` (set at the app root)
  * already disables JS-driven animation automatically; use this hook only
- * when a component needs to branch logic (e.g. skip a parallax effect
- * entirely) rather than just shortening a transition. */
+ * when a component needs to branch logic (e.g. the 404 flip board skipping
+ * its animation entirely) rather than just shortening a transition. */
 export { useReducedMotion };
 
 /** Scroll-into-view config shared by every reveal: fire once, slightly
@@ -95,6 +81,6 @@ export const pageEnterVariants: Variants = {
   visible: {
     opacity: 1,
     y: 0,
-    transition: { duration: DURATION.base, ease: EASE.inOutSmooth },
+    transition: PAGE_ENTER_TRANSITION,
   },
 };

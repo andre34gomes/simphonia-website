@@ -44,7 +44,6 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: path.resolve(__dirname),
   },
-  images: {},
   async headers() {
     return [
       {
