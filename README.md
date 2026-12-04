@@ -104,20 +104,19 @@ excluded from both (they're single-use functional redirects, already `noindex` v
 See [`docs/INDEXING.md`](docs/INDEXING.md) for the verified production host, canonical and
 crawler behavior, and the remaining Google Search Console submission steps.
 
-### ⚠️ Universal Links / App Links — needs real values before going live
+### ⚠️ Universal Links / App Links — Android needs the Play signing fingerprint
 
-`src/app/.well-known/apple-app-site-association/route.ts` and
-`src/app/.well-known/assetlinks.json/route.ts` carry over **unresolved placeholders** from the
-previous site (`$(APPLE_TEAM_ID)` and `$(APP_SHA256_FINGERPRINT)`) — no substitution mechanism
-was found in the old repo either, so these may never have been live. Replace them with:
+`src/app/.well-known/apple-app-site-association/route.ts` claims `/join` for
+`TMZ469B3A7.com.simphonia.app` (the team the iOS project signs with), so iOS Universal Links work
+once the app is installed from the App Store or TestFlight.
 
-- **`$(APPLE_TEAM_ID)`** — your 10-character Apple Developer Team ID (App Store Connect → Membership).
-- **`$(APP_SHA256_FINGERPRINT)`** — your app's SHA-256 signing certificate fingerprint
-  (Play Console → Setup → App integrity → App signing key certificate).
+`src/app/.well-known/assetlinks.json/route.ts` reads `ANDROID_APP_SHA256_FINGERPRINTS`
+(comma-separated `AB:CD:…`) and answers 404 until it is set. Set it in Vercel (Production) to the
+**App signing key certificate** SHA-256 from Play Console → Test and release → App integrity (not
+the upload key; add the upload key's too if you install builds signed with it), then redeploy.
 
-Until these are set, iOS Universal Links and Android App Links to `/join`
-will not open the app directly (the pages still work standalone as
-web fallbacks with QR codes / store badges).
+Until then Android App Links to `/join` will not open the app directly (the pages still work
+standalone as web fallbacks with QR codes / store badges).
 
 ### ⚠️ Known gap: no i18n (previous site had 21 languages)
 
