@@ -8,6 +8,7 @@ app for travelers. Built with Next.js (App Router), TypeScript, Tailwind CSS v4,
 - **Framework:** Next.js 16 (App Router, Turbopack)
 - **Language:** TypeScript
 - **Styling:** Tailwind CSS v4 + shadcn/ui (Base UI variant)
+- **Animation:** `motion` (scroll reveals and route transitions, respecting reduced motion)
 - **QR codes:** generated server-side with the `qrcode` package (no third-party API dependency)
 
 ## Getting Started
@@ -28,7 +29,8 @@ Open [http://localhost:3001](http://localhost:3001) to view the site. The dev se
 src/
   app/                  Route segments (App Router): home, about, destinations,
                         download, how-it-works, support, privacy, terms, plus
-                        robots.ts, sitemap.ts and not-found.tsx
+                        robots.ts, sitemap.ts, not-found.tsx and template.tsx
+                        (route enter transition)
     join/               Referral deep-link landing page
     open-in-app/        "Continue on mobile" page (QR code + store badges)
     .well-known/        apple-app-site-association + assetlinks.json routes
@@ -42,8 +44,8 @@ src/
     ui/                 shadcn/ui primitives
   data/                 Static content: destinations, features, FAQs, nav,
                         legal/ (JSON mirrored from the backend)
-  lib/                  Shared utilities (env, site/SEO config, API client, motion
-                        presets, QR generation, device/UA sniffing)
+  lib/                  Shared utilities (env, site/SEO config, JSON-LD builders,
+                        API client, motion presets, QR generation, device/UA sniffing)
 public/                 Favicon, PWA icons and manifest, store badge SVGs
 scripts/                check-legal-sync.mjs (npm run check:legal)
 ```
@@ -108,7 +110,7 @@ Set these variables in Vercel (Settings > Environment Variables), per environmen
 | `NEXT_PUBLIC_API_BASE` | `https://api-test.simphonia.pt` | `https://api.simphonia.pt` |
 | `NEXT_PUBLIC_SITE_URL` | `https://test.simphonia.pt` | `https://simphonia.pt` |
 
-They are read in `src/lib/env.ts`; staging/production builds fail if a URL is missing, so a deployed site can never silently fall back to another backend. Staging serves `X-Robots-Tag: noindex` and a disallow-all `robots.txt`. For local dev copy `.env.example` to `.env` (the only local env file).
+They are read in `src/lib/env.ts`; staging/production builds fail if a URL is missing, so a deployed site can never silently fall back to another backend. Staging serves `X-Robots-Tag: noindex, nofollow` and a disallow-all `robots.txt`. For local dev copy `.env.example` to `.env` (the only local env file).
 
 ### Security headers, robots & sitemap
 
@@ -116,6 +118,18 @@ They are read in `src/lib/env.ts`; staging/production builds fail if a URL is mi
 HSTS, Referrer-Policy, Permissions-Policy, COOP) on every route. `src/app/robots.ts` and
 `src/app/sitemap.ts` generate `/robots.txt` and `/sitemap.xml` — the deep-link pages are
 excluded from both (they're single-use functional redirects, already `noindex` via page metadata).
+
+### Structured data (JSON-LD)
+
+`src/lib/structured-data.ts` builds the schema.org objects and `src/components/shared/json-ld.tsx`
+renders them as `<script type="application/ld+json">`. URLs are built from `NEXT_PUBLIC_SITE_URL`.
+
+| Schema | Where |
+|--------|-------|
+| `Organization` + `WebSite` | Every page (`src/app/layout.tsx`) |
+| `MobileApplication` (App Store + Google Play install URLs) | Home |
+| `BreadcrumbList` (Home > page) | About, Destinations, Download, How It Works, Support |
+| `FAQPage` | Support (same Q&A as the visible FAQ in `src/data/support-faqs.ts`) |
 
 ### Production readiness and indexing
 

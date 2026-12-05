@@ -2,8 +2,8 @@
 //
 // Environments: development (local), staging (the "test" mirror of prod) and
 // production. NEXT_PUBLIC_* values are inlined at build time, so each
-// environment is a separate build (Vercel: Preview/staging vs Production env
-// vars — see README).
+// environment is a separate build (Vercel: the Production env vars of the
+// simphonia-test and simphonia-prod projects — see README).
 // Each variable is read via a literal `process.env.NEXT_PUBLIC_X` access so
 // Next.js can inline it.
 

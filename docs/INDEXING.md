@@ -1,7 +1,7 @@
 # Production hosting and Google indexing
 
-The first sections are current guidance. The last section keeps the point-in-time audit notes
-for reference; re-check them before acting on them.
+The first sections are current guidance. The last section lists the open items that are still
+unverified or failing.
 
 ## Hosting
 
@@ -26,6 +26,10 @@ Vercel Domains advisory for the active project.
   and is protected by Vercel Authentication. Keep it out of public indexing.
 - Every page sets a route-specific canonical URL built from `SITE_URL`. Open Graph and Twitter
   images point to `/icon-512.png`.
+- Every page carries `Organization` and `WebSite` JSON-LD. The home page adds
+  `MobileApplication`, the top-level content pages add `BreadcrumbList`, and Support adds
+  `FAQPage` (see the README's [Structured data](../README.md#structured-data-json-ld) section). Validate changes with
+  Google's Rich Results Test.
 
 ## Manual Search Console steps
 
@@ -41,21 +45,12 @@ Vercel Domains advisory for the active project.
 5. Monitor indexing and crawl errors. Submission and successful fetch are not guarantees that
    Google will index a URL.
 
-## Audit notes (recorded October 2026; point-in-time, not re-verified)
+## Open items (re-checked 5 December 2026)
 
-- Vercel reported the production and test domains verified and not misconfigured, but also
-  `ipStatus: required-change`, recommending `76.76.21.21` for the apex. The apex then resolved
-  and served HTTPS correctly; no DNS changes were made.
-- The deployed homepage, `/robots.txt` and `/sitemap.xml` returned HTTPS 200 and the live
-  sitemap had eight entries. The deployed homepage did not yet emit a canonical tag and still
-  referenced a missing `/og-image.png`; both were fixed in source for the next deployment.
-- The live `robots.txt` contained legacy disallows for `/reset-password` and `/verify-email`
-  that are not in the current source; confirm they are gone after deployment.
-- Search Console was not connected, so submission and indexing status were unverified. The
-  DNS TXT token proves a token is published, not that the property is verified or indexed.
-- The connected Vercel account was on Hobby, which the backend deployment guide describes as
-  non-commercial; confirm the plan before commercial production use.
-- `https://api.simphonia.pt/q/health/ready` and the same path on `api-test` returned HTTP 404;
-  the only production deployment of `simphonia-api-prod` had been canceled by the
-  ignored-build-step branch filter. Verify the health route and a successful production-branch
-  deployment before treating API readiness as verified.
+- Search Console is not connected, so submission and indexing status are unverified. The DNS
+  TXT token proves a token is published, not that the property is verified or indexed.
+- The Vercel team's plan was not confirmed. The backend deployment guide describes Hobby as
+  non-commercial, so confirm the plan before commercial production use.
+- `https://api.simphonia.pt/q/health/ready` and the same path on `api-test` return HTTP 404,
+  although `simphonia-api-prod` now has READY production deployments of `develop`. Check the
+  health route before treating API readiness as verified.
